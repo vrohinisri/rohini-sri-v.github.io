@@ -1,0 +1,43 @@
+/* variables.css — professional lavender on dark theme */
+
+:root {
+  /* Dark base */
+  --bg:              #0d0b14;
+  --bg-2:            #120f1c;
+  --surface:         #181425;
+  --surface-2:       #1f1a30;
+  --border:          rgba(167, 139, 250, 0.12);
+  --border-strong:   rgba(167, 139, 250, 0.3);
+
+  /* Text */
+  --text:            #ede9f8;
+  --muted:           #9990b8;
+  --subtle:          #4e4670;
+
+  /* Accent — lavender/violet */
+  --accent:          #a78bfa;
+  --accent-dim:      rgba(167, 139, 250, 0.12);
+  --accent-glow:     rgba(167, 139, 250, 0.28);
+  --accent-2:        #c4b5fd;
+
+  /* Tag / badge */
+  --tag-bg:          rgba(167, 139, 250, 0.1);
+  --tag-text:        #c4b5fd;
+  --tag-border:      rgba(167, 139, 250, 0.25);
+
+  /* Layout */
+  --nav-h:           65px;
+  --max-w:           1100px;
+
+  /* Typography */
+  --font-display:    'Space Grotesk', sans-serif;
+  --font-body:       'Space Grotesk', sans-serif;
+  --font-mono:       'Space Mono', monospace;
+
+  /* Radius */
+  --radius-sm:       4px;
+  --radius-md:       8px;
+  --radius-lg:       12px;
+  --radius-xl:       16px;
+  --radius-pill:     100px;
+}
